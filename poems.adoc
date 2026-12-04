@@ -3271,7 +3271,7 @@ ____
 
 
 
-===== To converse with the greats by Vera Pavlova Translated by Steven Seymour
+===== To converse with the greats by Vera Pavlova
 [verse]
 ____
 To converse with the greats
@@ -4905,7 +4905,7 @@ ____
 
 
 
-===== Destruction by Charles Baudelaire translated by c. F. Macintyre
+===== Destruction by Charles Baudelaire 
 [verse]
 ____
 At my side the Demon writhes forever,
@@ -4929,7 +4929,7 @@ ____
 
 
 
-===== Try to Praise the Mutilated World by Adam Zagajewski translated by Clare Cavanagh
+===== Try to Praise the Mutilated World by Adam Zagajewski 
 [verse]
 ____
 Try to praise the mutilated world.
