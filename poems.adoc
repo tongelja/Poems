@@ -8654,11 +8654,94 @@ ____
 ===== King James Bible, Ecclesiastes
 [verse]
 ____
-Ch. 9 
+Ch. 1, 18
+For in much wisdom is much grief: and he that increaseth knowledge increaseth sorrow.
+____
+
+[verse]
+____
+Ch. 2, 22-23
+For what hath man of all his labour, and of the vexation of his heart, wherein he hath laboured under the sun?  For all his days are sorrows, and his travail grief; yea, his heart taketh not rest in the night. This is also vanity.
+____
+
+[verse]
+____
+Ch. 4, 6
+Better is an handful with quietness, than both the hands full with travail and vexation of spirit.
+____
+
+[verse]
+____
+Ch. 6, 9
+Better is the sight of the eyes than the wandering of the desire: this is also vanity and vexation of spirit.
+____
+
+[verse]
+____
+Ch. 6, 11-12
+Seeing there be many things that increase vanity, what is man the better?  For who knoweth what is good for man in this life, all the days of his vain life which he spendeth as a shadow? for who can tell a man what shall be after him under the
+____
+
+[verse]
+____
+Ch. 7, 10
+Say not thou, What is the cause that the former days were better than these? for thou dost not inquire wisely concerning this.
+____
+
+[verse]
+____
+Ch. 7, 23-24
+All this have I proved by wisdom: I said, I will be wise; but it was far from me. That which is far off, and exceeding deep, who can find it
+____
+
+[verse]
+____
+Ch. 8 10-
+And so I saw the wicked buried, who had come and gone from the place of the holy, and they were forgotten in the city where they had so done: this is also vanity. 
+
+Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil. 
+
+Though a sinner do evil an hundred times, and his days be prolonged, yet surely I know that it shall be well with them that fear God, which fear before him:  But it shall not be well with the wicked, neither shall he prolong his days, which are as a shadow; because he feareth not before God. 
+
+There is a vanity which is done upon the earth; that there be just men, unto whom it happeneth according to the work of the wicked; again, there be wicked men, to whom it happeneth according to the work of the righteous: I said that this also is vanity. 
+
+Then I commended mirth, because a man hath no better thing under the sun, than to eat, and to drink, and to be merry: for that shall abide with him of his labour the days of his life, which God giveth him under the sun. 
+
+When I applied mine heart to know wisdom, and to see the business that is done upon the earth (for also there is that neither day nor night seeth sleep with his eye)  Then I beheld all the work of God, that a man cannot find out the work that is done under the because though a man labour to seek it out, yet he shall not find it; yea further; though a wise man think to know it, yet shall he not be able to find it.
+
+[verse]
+____
+Ch. 9, 9-11
 Live joyfully with the wife whom thou lovest all the days of the life of thy vanity, which he hath given thee under the sun, all the days of thy vanity: for that is thy portion in this life, and in thy labour which thou takest  under the sun. 
+
 Whatsoever thy hand findeth to do, do it with thy might; for there is  no work, nor device, nor knowledge, nor wisdom, in the grave,  whither thou goest. 
+
 I returned, and saw under the sun, that the race is not to the swift,  nor the battle to the strong, neither yet bread to the wise, nor yet riches  to men of understanding, nor yet favour to men of skill; but time and  chance happeneth to them all. 
+
 For man also knoweth not his time: as the fishes that are taken in an evil net,  and as the birds that are caught in the snare; so are the sons of men  snared in an evil time, when it falleth suddenly upon them. 
+____
+
+[verse]
+____
+Ch. 11, 3-4
+If the clouds be full of rain, they empty themselves upon the earth: and if the tree fall toward the south, or toward the north, in the place where the tree falleth, there it shall be. 
+
+He that observeth the wind shall not sow; and he that regardeth the clouds shall not reap.
+____
+
+[verse]
+____
+Ch. 11, 7
+Truly the light is sweet, and a pleasant thing it is for the eyes to behold the sun:  ECC11:08 But if a man live many years, and rejoice in them all; yet let him remember the days of darkness; for they shall be many. All that cometh is vanity.
+____
+
+[verse]
+____
+Ch. 12, 1-7
+
+Remember now thy Creator in the days of thy youth, while the evil days come not, nor the years draw nigh, when thou shalt say, I have no pleasure in them;  While the sun, or the light, or the moon, or the stars, be not darkened, nor the clouds return after the rain:  In the day when the keepers of the house shall tremble, and the strong men shall bow themselves, and the grinders cease because they are few, and those that look out of the windows be darkened,  And the doors shall be shut in the streets, when the sound of the grinding is low, and he shall rise up at the voice of the bird, and all the daughters of musick shall be brought low;  Also when they shall be afraid of that which is high, and fears shall be in the way, and the almond tree shall flourish, and the grasshopper shall be a burden, and desire shall fail: because man goeth to his long home, and the mourners go about the streets:  Or ever the silver cord be loosed, or the golden bowl be broken, or the pitcher be broken at the fountain, or the wheel broken at the cistern. 
+
+Then shall the dust return to the earth as it was: and the spirit shall return unto God who gave it.
 ____
 
 ===== King James Bible, Job
